@@ -34,3 +34,8 @@ payment and delivery records.
 ## Diagram
 
 ![ER Diagram](./Instagram%20Thrift%20Creator%20Store.png)
+
+---
+
+**Saurabh Ravte**  
+GitHub: [github.com/SaurabhRavte](https://github.com/SaurabhRavte)
